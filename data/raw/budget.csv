@@ -1,0 +1,721 @@
+month,practice,office,grade,budget_hours,budget_rate,budget_net_fees
+2026-05,Corporate,Frankfurt,Associate,141.2,579.6,75279.81
+2026-06,Corporate,Frankfurt,Associate,144.0,579.6,76785.41
+2026-07,Corporate,Frankfurt,Associate,141.2,579.6,75279.81
+2026-08,Corporate,Frankfurt,Associate,115.8,579.6,61729.45
+2026-09,Corporate,Frankfurt,Associate,127.1,579.6,67751.83
+2026-10,Corporate,Frankfurt,Associate,148.2,579.6,79043.8
+2026-11,Corporate,Frankfurt,Associate,152.5,579.6,81302.2
+2026-12,Corporate,Frankfurt,Associate,112.9,579.6,60223.85
+2027-01,Corporate,Frankfurt,Associate,141.2,579.6,75279.81
+2027-02,Corporate,Frankfurt,Associate,149.6,579.6,79796.6
+2027-03,Corporate,Frankfurt,Associate,155.3,579.6,82807.79
+2027-04,Corporate,Frankfurt,Associate,151.1,579.6,80549.4
+2026-05,Corporate,Frankfurt,Counsel,126.1,869.4,100821.18
+2026-06,Corporate,Frankfurt,Counsel,128.6,869.4,102837.6
+2026-07,Corporate,Frankfurt,Counsel,126.1,869.4,100821.18
+2026-08,Corporate,Frankfurt,Counsel,103.4,869.4,82673.36
+2026-09,Corporate,Frankfurt,Counsel,113.4,869.4,90739.06
+2026-10,Corporate,Frankfurt,Counsel,132.4,869.4,105862.24
+2026-11,Corporate,Frankfurt,Counsel,136.1,869.4,108886.87
+2026-12,Corporate,Frankfurt,Counsel,100.8,869.4,80656.94
+2027-01,Corporate,Frankfurt,Counsel,126.1,869.4,100821.18
+2027-02,Corporate,Frankfurt,Counsel,133.6,869.4,106870.45
+2027-03,Corporate,Frankfurt,Counsel,138.7,869.4,110903.29
+2027-04,Corporate,Frankfurt,Counsel,134.9,869.4,107878.66
+2026-05,Corporate,Frankfurt,Partner,121.0,1076.4,119833.17
+2026-06,Corporate,Frankfurt,Partner,123.4,1076.4,122229.83
+2026-07,Corporate,Frankfurt,Partner,121.0,1076.4,119833.17
+2026-08,Corporate,Frankfurt,Partner,99.2,1076.4,98263.2
+2026-09,Corporate,Frankfurt,Partner,108.9,1076.4,107849.85
+2026-10,Corporate,Frankfurt,Partner,127.1,1076.4,125824.83
+2026-11,Corporate,Frankfurt,Partner,130.7,1076.4,129419.82
+2026-12,Corporate,Frankfurt,Partner,96.8,1076.4,95866.54
+2027-01,Corporate,Frankfurt,Partner,121.0,1076.4,119833.17
+2027-02,Corporate,Frankfurt,Partner,128.3,1076.4,127023.16
+2027-03,Corporate,Frankfurt,Partner,133.1,1076.4,131816.49
+2027-04,Corporate,Frankfurt,Partner,129.5,1076.4,128221.49
+2026-05,Corporate,Frankfurt,Senior Associate,136.1,745.2,93331.6
+2026-06,Corporate,Frankfurt,Senior Associate,138.9,745.2,95198.24
+2026-07,Corporate,Frankfurt,Senior Associate,136.1,745.2,93331.6
+2026-08,Corporate,Frankfurt,Senior Associate,111.6,745.2,76531.91
+2026-09,Corporate,Frankfurt,Senior Associate,122.5,745.2,83998.44
+2026-10,Corporate,Frankfurt,Senior Associate,142.9,745.2,97998.18
+2026-11,Corporate,Frankfurt,Senior Associate,147.0,745.2,100798.13
+2026-12,Corporate,Frankfurt,Senior Associate,108.9,745.2,74665.28
+2027-01,Corporate,Frankfurt,Senior Associate,136.1,745.2,93331.6
+2027-02,Corporate,Frankfurt,Senior Associate,144.3,745.2,98931.5
+2027-03,Corporate,Frankfurt,Senior Associate,149.7,745.2,102664.76
+2027-04,Corporate,Frankfurt,Senior Associate,145.7,745.2,99864.82
+2026-05,Corporate,Frankfurt,Trainee,126.1,347.76,40328.47
+2026-06,Corporate,Frankfurt,Trainee,128.6,347.76,41135.04
+2026-07,Corporate,Frankfurt,Trainee,126.1,347.76,40328.47
+2026-08,Corporate,Frankfurt,Trainee,103.4,347.76,33069.35
+2026-09,Corporate,Frankfurt,Trainee,113.4,347.76,36295.62
+2026-10,Corporate,Frankfurt,Trainee,132.4,347.76,42344.89
+2026-11,Corporate,Frankfurt,Trainee,136.1,347.76,43554.75
+2026-12,Corporate,Frankfurt,Trainee,100.8,347.76,32262.78
+2027-01,Corporate,Frankfurt,Trainee,126.1,347.76,40328.47
+2027-02,Corporate,Frankfurt,Trainee,133.6,347.76,42748.18
+2027-03,Corporate,Frankfurt,Trainee,138.7,347.76,44361.32
+2027-04,Corporate,Frankfurt,Trainee,134.9,347.76,43151.46
+2026-05,Corporate,London,Associate,423.5,630.0,245477.65
+2026-06,Corporate,London,Associate,432.0,630.0,250387.2
+2026-07,Corporate,London,Associate,423.5,630.0,245477.65
+2026-08,Corporate,London,Associate,347.3,630.0,201291.67
+2026-09,Corporate,London,Associate,381.2,630.0,220929.88
+2026-10,Corporate,London,Associate,444.7,630.0,257751.53
+2026-11,Corporate,London,Associate,457.4,630.0,265115.86
+2026-12,Corporate,London,Associate,338.8,630.0,196382.12
+2027-01,Corporate,London,Associate,423.5,630.0,245477.65
+2027-02,Corporate,London,Associate,448.9,630.0,260206.31
+2027-03,Corporate,London,Associate,465.9,630.0,270025.41
+2027-04,Corporate,London,Associate,453.2,630.0,262661.08
+2026-05,Corporate,London,Counsel,126.1,945.0,109588.24
+2026-06,Corporate,London,Counsel,128.6,945.0,111780.0
+2026-07,Corporate,London,Counsel,126.1,945.0,109588.24
+2026-08,Corporate,London,Counsel,103.4,945.0,89862.35
+2026-09,Corporate,London,Counsel,113.4,945.0,98629.41
+2026-10,Corporate,London,Counsel,132.4,945.0,115067.65
+2026-11,Corporate,London,Counsel,136.1,945.0,118355.29
+2026-12,Corporate,London,Counsel,100.8,945.0,87670.59
+2027-01,Corporate,London,Counsel,126.1,945.0,109588.24
+2027-02,Corporate,London,Counsel,133.6,945.0,116163.53
+2027-03,Corporate,London,Counsel,138.7,945.0,120547.06
+2027-04,Corporate,London,Counsel,134.9,945.0,117259.41
+2026-05,Corporate,London,Partner,242.0,1170.0,260506.89
+2026-06,Corporate,London,Partner,246.9,1170.0,265717.03
+2026-07,Corporate,London,Partner,242.0,1170.0,260506.89
+2026-08,Corporate,London,Partner,198.5,1170.0,213615.65
+2026-09,Corporate,London,Partner,217.8,1170.0,234456.2
+2026-10,Corporate,London,Partner,254.1,1170.0,273532.24
+2026-11,Corporate,London,Partner,261.4,1170.0,281347.44
+2026-12,Corporate,London,Partner,193.6,1170.0,208405.51
+2027-01,Corporate,London,Partner,242.0,1170.0,260506.89
+2027-02,Corporate,London,Partner,256.5,1170.0,276137.3
+2027-03,Corporate,London,Partner,266.2,1170.0,286557.58
+2027-04,Corporate,London,Partner,259.0,1170.0,278742.37
+2026-05,Corporate,London,Senior Associate,272.3,810.0,202894.79
+2026-06,Corporate,London,Senior Associate,277.7,810.0,206952.69
+2026-07,Corporate,London,Senior Associate,272.3,810.0,202894.79
+2026-08,Corporate,London,Senior Associate,223.3,810.0,166373.73
+2026-09,Corporate,London,Senior Associate,245.0,810.0,182605.31
+2026-10,Corporate,London,Senior Associate,285.9,810.0,213039.53
+2026-11,Corporate,London,Senior Associate,294.1,810.0,219126.37
+2026-12,Corporate,London,Senior Associate,217.8,810.0,162315.83
+2027-01,Corporate,London,Senior Associate,272.3,810.0,202894.79
+2027-02,Corporate,London,Senior Associate,288.6,810.0,215068.48
+2027-03,Corporate,London,Senior Associate,299.5,810.0,223184.27
+2027-04,Corporate,London,Senior Associate,291.3,810.0,217097.43
+2026-05,Corporate,London,Trainee,126.1,378.0,43835.29
+2026-06,Corporate,London,Trainee,128.6,378.0,44712.0
+2026-07,Corporate,London,Trainee,126.1,378.0,43835.29
+2026-08,Corporate,London,Trainee,103.4,378.0,35944.94
+2026-09,Corporate,London,Trainee,113.4,378.0,39451.76
+2026-10,Corporate,London,Trainee,132.4,378.0,46027.06
+2026-11,Corporate,London,Trainee,136.1,378.0,47342.12
+2026-12,Corporate,London,Trainee,100.8,378.0,35068.24
+2027-01,Corporate,London,Trainee,126.1,378.0,43835.29
+2027-02,Corporate,London,Trainee,133.6,378.0,46465.41
+2027-03,Corporate,London,Trainee,138.7,378.0,48218.82
+2027-04,Corporate,London,Trainee,134.9,378.0,46903.76
+2026-05,Corporate,New York,Associate,141.2,705.6,91644.99
+2026-06,Corporate,New York,Associate,144.0,705.6,93477.89
+2026-07,Corporate,New York,Associate,141.2,705.6,91644.99
+2026-08,Corporate,New York,Associate,115.8,705.6,75148.89
+2026-09,Corporate,New York,Associate,127.1,705.6,82480.49
+2026-10,Corporate,New York,Associate,148.2,705.6,96227.24
+2026-11,Corporate,New York,Associate,152.5,705.6,98976.59
+2026-12,Corporate,New York,Associate,112.9,705.6,73315.99
+2027-01,Corporate,New York,Associate,141.2,705.6,91644.99
+2027-02,Corporate,New York,Associate,149.6,705.6,97143.69
+2027-03,Corporate,New York,Associate,155.3,705.6,100809.49
+2027-04,Corporate,New York,Associate,151.1,705.6,98060.14
+2026-05,Corporate,New York,Counsel,126.1,1058.4,122738.82
+2026-06,Corporate,New York,Counsel,128.6,1058.4,125193.6
+2026-07,Corporate,New York,Counsel,126.1,1058.4,122738.82
+2026-08,Corporate,New York,Counsel,103.4,1058.4,100645.84
+2026-09,Corporate,New York,Counsel,113.4,1058.4,110464.94
+2026-10,Corporate,New York,Counsel,132.4,1058.4,128875.76
+2026-11,Corporate,New York,Counsel,136.1,1058.4,132557.93
+2026-12,Corporate,New York,Counsel,100.8,1058.4,98191.06
+2027-01,Corporate,New York,Counsel,126.1,1058.4,122738.82
+2027-02,Corporate,New York,Counsel,133.6,1058.4,130103.15
+2027-03,Corporate,New York,Counsel,138.7,1058.4,135012.71
+2027-04,Corporate,New York,Counsel,134.9,1058.4,131330.54
+2026-05,Corporate,New York,Partner,121.0,1310.4,145883.86
+2026-06,Corporate,New York,Partner,123.4,1310.4,148801.54
+2026-07,Corporate,New York,Partner,121.0,1310.4,145883.86
+2026-08,Corporate,New York,Partner,99.2,1310.4,119624.76
+2026-09,Corporate,New York,Partner,108.9,1310.4,131295.47
+2026-10,Corporate,New York,Partner,127.1,1310.4,153178.05
+2026-11,Corporate,New York,Partner,130.7,1310.4,157554.57
+2026-12,Corporate,New York,Partner,96.8,1310.4,116707.09
+2027-01,Corporate,New York,Partner,121.0,1310.4,145883.86
+2027-02,Corporate,New York,Partner,128.3,1310.4,154636.89
+2027-03,Corporate,New York,Partner,133.1,1310.4,160472.24
+2027-04,Corporate,New York,Partner,129.5,1310.4,156095.73
+2026-05,Corporate,New York,Senior Associate,136.1,907.2,113621.08
+2026-06,Corporate,New York,Senior Associate,138.9,907.2,115893.5
+2026-07,Corporate,New York,Senior Associate,136.1,907.2,113621.08
+2026-08,Corporate,New York,Senior Associate,111.6,907.2,93169.29
+2026-09,Corporate,New York,Senior Associate,122.5,907.2,102258.97
+2026-10,Corporate,New York,Senior Associate,142.9,907.2,119302.14
+2026-11,Corporate,New York,Senior Associate,147.0,907.2,122710.77
+2026-12,Corporate,New York,Senior Associate,108.9,907.2,90896.87
+2027-01,Corporate,New York,Senior Associate,136.1,907.2,113621.08
+2027-02,Corporate,New York,Senior Associate,144.3,907.2,120438.35
+2027-03,Corporate,New York,Senior Associate,149.7,907.2,124983.19
+2027-04,Corporate,New York,Senior Associate,145.7,907.2,121574.56
+2026-05,Corporate,New York,Trainee,126.1,423.36,49095.53
+2026-06,Corporate,New York,Trainee,128.6,423.36,50077.44
+2026-07,Corporate,New York,Trainee,126.1,423.36,49095.53
+2026-08,Corporate,New York,Trainee,103.4,423.36,40258.33
+2026-09,Corporate,New York,Trainee,113.4,423.36,44185.98
+2026-10,Corporate,New York,Trainee,132.4,423.36,51550.31
+2026-11,Corporate,New York,Trainee,136.1,423.36,53023.17
+2026-12,Corporate,New York,Trainee,100.8,423.36,39276.42
+2027-01,Corporate,New York,Trainee,126.1,423.36,49095.53
+2027-02,Corporate,New York,Trainee,133.6,423.36,52041.26
+2027-03,Corporate,New York,Trainee,138.7,423.36,54005.08
+2027-04,Corporate,New York,Trainee,134.9,423.36,52532.22
+2026-05,Disputes,Frankfurt,Associate,141.2,579.6,75279.81
+2026-06,Disputes,Frankfurt,Associate,144.0,579.6,76785.41
+2026-07,Disputes,Frankfurt,Associate,141.2,579.6,75279.81
+2026-08,Disputes,Frankfurt,Associate,115.8,579.6,61729.45
+2026-09,Disputes,Frankfurt,Associate,127.1,579.6,67751.83
+2026-10,Disputes,Frankfurt,Associate,148.2,579.6,79043.8
+2026-11,Disputes,Frankfurt,Associate,152.5,579.6,81302.2
+2026-12,Disputes,Frankfurt,Associate,112.9,579.6,60223.85
+2027-01,Disputes,Frankfurt,Associate,141.2,579.6,75279.81
+2027-02,Disputes,Frankfurt,Associate,149.6,579.6,79796.6
+2027-03,Disputes,Frankfurt,Associate,155.3,579.6,82807.79
+2027-04,Disputes,Frankfurt,Associate,151.1,579.6,80549.4
+2026-05,Disputes,Frankfurt,Counsel,126.1,869.4,100821.18
+2026-06,Disputes,Frankfurt,Counsel,128.6,869.4,102837.6
+2026-07,Disputes,Frankfurt,Counsel,126.1,869.4,100821.18
+2026-08,Disputes,Frankfurt,Counsel,103.4,869.4,82673.36
+2026-09,Disputes,Frankfurt,Counsel,113.4,869.4,90739.06
+2026-10,Disputes,Frankfurt,Counsel,132.4,869.4,105862.24
+2026-11,Disputes,Frankfurt,Counsel,136.1,869.4,108886.87
+2026-12,Disputes,Frankfurt,Counsel,100.8,869.4,80656.94
+2027-01,Disputes,Frankfurt,Counsel,126.1,869.4,100821.18
+2027-02,Disputes,Frankfurt,Counsel,133.6,869.4,106870.45
+2027-03,Disputes,Frankfurt,Counsel,138.7,869.4,110903.29
+2027-04,Disputes,Frankfurt,Counsel,134.9,869.4,107878.66
+2026-05,Disputes,Frankfurt,Partner,121.0,1076.4,119833.17
+2026-06,Disputes,Frankfurt,Partner,123.4,1076.4,122229.83
+2026-07,Disputes,Frankfurt,Partner,121.0,1076.4,119833.17
+2026-08,Disputes,Frankfurt,Partner,99.2,1076.4,98263.2
+2026-09,Disputes,Frankfurt,Partner,108.9,1076.4,107849.85
+2026-10,Disputes,Frankfurt,Partner,127.1,1076.4,125824.83
+2026-11,Disputes,Frankfurt,Partner,130.7,1076.4,129419.82
+2026-12,Disputes,Frankfurt,Partner,96.8,1076.4,95866.54
+2027-01,Disputes,Frankfurt,Partner,121.0,1076.4,119833.17
+2027-02,Disputes,Frankfurt,Partner,128.3,1076.4,127023.16
+2027-03,Disputes,Frankfurt,Partner,133.1,1076.4,131816.49
+2027-04,Disputes,Frankfurt,Partner,129.5,1076.4,128221.49
+2026-05,Disputes,Frankfurt,Senior Associate,136.1,745.2,93331.6
+2026-06,Disputes,Frankfurt,Senior Associate,138.9,745.2,95198.24
+2026-07,Disputes,Frankfurt,Senior Associate,136.1,745.2,93331.6
+2026-08,Disputes,Frankfurt,Senior Associate,111.6,745.2,76531.91
+2026-09,Disputes,Frankfurt,Senior Associate,122.5,745.2,83998.44
+2026-10,Disputes,Frankfurt,Senior Associate,142.9,745.2,97998.18
+2026-11,Disputes,Frankfurt,Senior Associate,147.0,745.2,100798.13
+2026-12,Disputes,Frankfurt,Senior Associate,108.9,745.2,74665.28
+2027-01,Disputes,Frankfurt,Senior Associate,136.1,745.2,93331.6
+2027-02,Disputes,Frankfurt,Senior Associate,144.3,745.2,98931.5
+2027-03,Disputes,Frankfurt,Senior Associate,149.7,745.2,102664.76
+2027-04,Disputes,Frankfurt,Senior Associate,145.7,745.2,99864.82
+2026-05,Disputes,Frankfurt,Trainee,126.1,347.76,40328.47
+2026-06,Disputes,Frankfurt,Trainee,128.6,347.76,41135.04
+2026-07,Disputes,Frankfurt,Trainee,126.1,347.76,40328.47
+2026-08,Disputes,Frankfurt,Trainee,103.4,347.76,33069.35
+2026-09,Disputes,Frankfurt,Trainee,113.4,347.76,36295.62
+2026-10,Disputes,Frankfurt,Trainee,132.4,347.76,42344.89
+2026-11,Disputes,Frankfurt,Trainee,136.1,347.76,43554.75
+2026-12,Disputes,Frankfurt,Trainee,100.8,347.76,32262.78
+2027-01,Disputes,Frankfurt,Trainee,126.1,347.76,40328.47
+2027-02,Disputes,Frankfurt,Trainee,133.6,347.76,42748.18
+2027-03,Disputes,Frankfurt,Trainee,138.7,347.76,44361.32
+2027-04,Disputes,Frankfurt,Trainee,134.9,347.76,43151.46
+2026-05,Disputes,London,Associate,423.5,630.0,245477.65
+2026-06,Disputes,London,Associate,432.0,630.0,250387.2
+2026-07,Disputes,London,Associate,423.5,630.0,245477.65
+2026-08,Disputes,London,Associate,347.3,630.0,201291.67
+2026-09,Disputes,London,Associate,381.2,630.0,220929.88
+2026-10,Disputes,London,Associate,444.7,630.0,257751.53
+2026-11,Disputes,London,Associate,457.4,630.0,265115.86
+2026-12,Disputes,London,Associate,338.8,630.0,196382.12
+2027-01,Disputes,London,Associate,423.5,630.0,245477.65
+2027-02,Disputes,London,Associate,448.9,630.0,260206.31
+2027-03,Disputes,London,Associate,465.9,630.0,270025.41
+2027-04,Disputes,London,Associate,453.2,630.0,262661.08
+2026-05,Disputes,London,Counsel,126.1,945.0,109588.24
+2026-06,Disputes,London,Counsel,128.6,945.0,111780.0
+2026-07,Disputes,London,Counsel,126.1,945.0,109588.24
+2026-08,Disputes,London,Counsel,103.4,945.0,89862.35
+2026-09,Disputes,London,Counsel,113.4,945.0,98629.41
+2026-10,Disputes,London,Counsel,132.4,945.0,115067.65
+2026-11,Disputes,London,Counsel,136.1,945.0,118355.29
+2026-12,Disputes,London,Counsel,100.8,945.0,87670.59
+2027-01,Disputes,London,Counsel,126.1,945.0,109588.24
+2027-02,Disputes,London,Counsel,133.6,945.0,116163.53
+2027-03,Disputes,London,Counsel,138.7,945.0,120547.06
+2027-04,Disputes,London,Counsel,134.9,945.0,117259.41
+2026-05,Disputes,London,Partner,242.0,1170.0,260506.89
+2026-06,Disputes,London,Partner,246.9,1170.0,265717.03
+2026-07,Disputes,London,Partner,242.0,1170.0,260506.89
+2026-08,Disputes,London,Partner,198.5,1170.0,213615.65
+2026-09,Disputes,London,Partner,217.8,1170.0,234456.2
+2026-10,Disputes,London,Partner,254.1,1170.0,273532.24
+2026-11,Disputes,London,Partner,261.4,1170.0,281347.44
+2026-12,Disputes,London,Partner,193.6,1170.0,208405.51
+2027-01,Disputes,London,Partner,242.0,1170.0,260506.89
+2027-02,Disputes,London,Partner,256.5,1170.0,276137.3
+2027-03,Disputes,London,Partner,266.2,1170.0,286557.58
+2027-04,Disputes,London,Partner,259.0,1170.0,278742.37
+2026-05,Disputes,London,Senior Associate,272.3,810.0,202894.79
+2026-06,Disputes,London,Senior Associate,277.7,810.0,206952.69
+2026-07,Disputes,London,Senior Associate,272.3,810.0,202894.79
+2026-08,Disputes,London,Senior Associate,223.3,810.0,166373.73
+2026-09,Disputes,London,Senior Associate,245.0,810.0,182605.31
+2026-10,Disputes,London,Senior Associate,285.9,810.0,213039.53
+2026-11,Disputes,London,Senior Associate,294.1,810.0,219126.37
+2026-12,Disputes,London,Senior Associate,217.8,810.0,162315.83
+2027-01,Disputes,London,Senior Associate,272.3,810.0,202894.79
+2027-02,Disputes,London,Senior Associate,288.6,810.0,215068.48
+2027-03,Disputes,London,Senior Associate,299.5,810.0,223184.27
+2027-04,Disputes,London,Senior Associate,291.3,810.0,217097.43
+2026-05,Disputes,London,Trainee,126.1,378.0,43835.29
+2026-06,Disputes,London,Trainee,128.6,378.0,44712.0
+2026-07,Disputes,London,Trainee,126.1,378.0,43835.29
+2026-08,Disputes,London,Trainee,103.4,378.0,35944.94
+2026-09,Disputes,London,Trainee,113.4,378.0,39451.76
+2026-10,Disputes,London,Trainee,132.4,378.0,46027.06
+2026-11,Disputes,London,Trainee,136.1,378.0,47342.12
+2026-12,Disputes,London,Trainee,100.8,378.0,35068.24
+2027-01,Disputes,London,Trainee,126.1,378.0,43835.29
+2027-02,Disputes,London,Trainee,133.6,378.0,46465.41
+2027-03,Disputes,London,Trainee,138.7,378.0,48218.82
+2027-04,Disputes,London,Trainee,134.9,378.0,46903.76
+2026-05,Disputes,New York,Associate,141.2,705.6,91644.99
+2026-06,Disputes,New York,Associate,144.0,705.6,93477.89
+2026-07,Disputes,New York,Associate,141.2,705.6,91644.99
+2026-08,Disputes,New York,Associate,115.8,705.6,75148.89
+2026-09,Disputes,New York,Associate,127.1,705.6,82480.49
+2026-10,Disputes,New York,Associate,148.2,705.6,96227.24
+2026-11,Disputes,New York,Associate,152.5,705.6,98976.59
+2026-12,Disputes,New York,Associate,112.9,705.6,73315.99
+2027-01,Disputes,New York,Associate,141.2,705.6,91644.99
+2027-02,Disputes,New York,Associate,149.6,705.6,97143.69
+2027-03,Disputes,New York,Associate,155.3,705.6,100809.49
+2027-04,Disputes,New York,Associate,151.1,705.6,98060.14
+2026-05,Disputes,New York,Counsel,126.1,1058.4,122738.82
+2026-06,Disputes,New York,Counsel,128.6,1058.4,125193.6
+2026-07,Disputes,New York,Counsel,126.1,1058.4,122738.82
+2026-08,Disputes,New York,Counsel,103.4,1058.4,100645.84
+2026-09,Disputes,New York,Counsel,113.4,1058.4,110464.94
+2026-10,Disputes,New York,Counsel,132.4,1058.4,128875.76
+2026-11,Disputes,New York,Counsel,136.1,1058.4,132557.93
+2026-12,Disputes,New York,Counsel,100.8,1058.4,98191.06
+2027-01,Disputes,New York,Counsel,126.1,1058.4,122738.82
+2027-02,Disputes,New York,Counsel,133.6,1058.4,130103.15
+2027-03,Disputes,New York,Counsel,138.7,1058.4,135012.71
+2027-04,Disputes,New York,Counsel,134.9,1058.4,131330.54
+2026-05,Disputes,New York,Partner,121.0,1310.4,145883.86
+2026-06,Disputes,New York,Partner,123.4,1310.4,148801.54
+2026-07,Disputes,New York,Partner,121.0,1310.4,145883.86
+2026-08,Disputes,New York,Partner,99.2,1310.4,119624.76
+2026-09,Disputes,New York,Partner,108.9,1310.4,131295.47
+2026-10,Disputes,New York,Partner,127.1,1310.4,153178.05
+2026-11,Disputes,New York,Partner,130.7,1310.4,157554.57
+2026-12,Disputes,New York,Partner,96.8,1310.4,116707.09
+2027-01,Disputes,New York,Partner,121.0,1310.4,145883.86
+2027-02,Disputes,New York,Partner,128.3,1310.4,154636.89
+2027-03,Disputes,New York,Partner,133.1,1310.4,160472.24
+2027-04,Disputes,New York,Partner,129.5,1310.4,156095.73
+2026-05,Disputes,New York,Senior Associate,136.1,907.2,113621.08
+2026-06,Disputes,New York,Senior Associate,138.9,907.2,115893.5
+2026-07,Disputes,New York,Senior Associate,136.1,907.2,113621.08
+2026-08,Disputes,New York,Senior Associate,111.6,907.2,93169.29
+2026-09,Disputes,New York,Senior Associate,122.5,907.2,102258.97
+2026-10,Disputes,New York,Senior Associate,142.9,907.2,119302.14
+2026-11,Disputes,New York,Senior Associate,147.0,907.2,122710.77
+2026-12,Disputes,New York,Senior Associate,108.9,907.2,90896.87
+2027-01,Disputes,New York,Senior Associate,136.1,907.2,113621.08
+2027-02,Disputes,New York,Senior Associate,144.3,907.2,120438.35
+2027-03,Disputes,New York,Senior Associate,149.7,907.2,124983.19
+2027-04,Disputes,New York,Senior Associate,145.7,907.2,121574.56
+2026-05,Disputes,New York,Trainee,126.1,423.36,49095.53
+2026-06,Disputes,New York,Trainee,128.6,423.36,50077.44
+2026-07,Disputes,New York,Trainee,126.1,423.36,49095.53
+2026-08,Disputes,New York,Trainee,103.4,423.36,40258.33
+2026-09,Disputes,New York,Trainee,113.4,423.36,44185.98
+2026-10,Disputes,New York,Trainee,132.4,423.36,51550.31
+2026-11,Disputes,New York,Trainee,136.1,423.36,53023.17
+2026-12,Disputes,New York,Trainee,100.8,423.36,39276.42
+2027-01,Disputes,New York,Trainee,126.1,423.36,49095.53
+2027-02,Disputes,New York,Trainee,133.6,423.36,52041.26
+2027-03,Disputes,New York,Trainee,138.7,423.36,54005.08
+2027-04,Disputes,New York,Trainee,134.9,423.36,52532.22
+2026-05,Finance,Frankfurt,Associate,141.2,579.6,75279.81
+2026-06,Finance,Frankfurt,Associate,144.0,579.6,76785.41
+2026-07,Finance,Frankfurt,Associate,141.2,579.6,75279.81
+2026-08,Finance,Frankfurt,Associate,115.8,579.6,61729.45
+2026-09,Finance,Frankfurt,Associate,127.1,579.6,67751.83
+2026-10,Finance,Frankfurt,Associate,148.2,579.6,79043.8
+2026-11,Finance,Frankfurt,Associate,152.5,579.6,81302.2
+2026-12,Finance,Frankfurt,Associate,112.9,579.6,60223.85
+2027-01,Finance,Frankfurt,Associate,141.2,579.6,75279.81
+2027-02,Finance,Frankfurt,Associate,149.6,579.6,79796.6
+2027-03,Finance,Frankfurt,Associate,155.3,579.6,82807.79
+2027-04,Finance,Frankfurt,Associate,151.1,579.6,80549.4
+2026-05,Finance,Frankfurt,Counsel,126.1,869.4,100821.18
+2026-06,Finance,Frankfurt,Counsel,128.6,869.4,102837.6
+2026-07,Finance,Frankfurt,Counsel,126.1,869.4,100821.18
+2026-08,Finance,Frankfurt,Counsel,103.4,869.4,82673.36
+2026-09,Finance,Frankfurt,Counsel,113.4,869.4,90739.06
+2026-10,Finance,Frankfurt,Counsel,132.4,869.4,105862.24
+2026-11,Finance,Frankfurt,Counsel,136.1,869.4,108886.87
+2026-12,Finance,Frankfurt,Counsel,100.8,869.4,80656.94
+2027-01,Finance,Frankfurt,Counsel,126.1,869.4,100821.18
+2027-02,Finance,Frankfurt,Counsel,133.6,869.4,106870.45
+2027-03,Finance,Frankfurt,Counsel,138.7,869.4,110903.29
+2027-04,Finance,Frankfurt,Counsel,134.9,869.4,107878.66
+2026-05,Finance,Frankfurt,Partner,121.0,1076.4,119833.17
+2026-06,Finance,Frankfurt,Partner,123.4,1076.4,122229.83
+2026-07,Finance,Frankfurt,Partner,121.0,1076.4,119833.17
+2026-08,Finance,Frankfurt,Partner,99.2,1076.4,98263.2
+2026-09,Finance,Frankfurt,Partner,108.9,1076.4,107849.85
+2026-10,Finance,Frankfurt,Partner,127.1,1076.4,125824.83
+2026-11,Finance,Frankfurt,Partner,130.7,1076.4,129419.82
+2026-12,Finance,Frankfurt,Partner,96.8,1076.4,95866.54
+2027-01,Finance,Frankfurt,Partner,121.0,1076.4,119833.17
+2027-02,Finance,Frankfurt,Partner,128.3,1076.4,127023.16
+2027-03,Finance,Frankfurt,Partner,133.1,1076.4,131816.49
+2027-04,Finance,Frankfurt,Partner,129.5,1076.4,128221.49
+2026-05,Finance,Frankfurt,Senior Associate,136.1,745.2,93331.6
+2026-06,Finance,Frankfurt,Senior Associate,138.9,745.2,95198.24
+2026-07,Finance,Frankfurt,Senior Associate,136.1,745.2,93331.6
+2026-08,Finance,Frankfurt,Senior Associate,111.6,745.2,76531.91
+2026-09,Finance,Frankfurt,Senior Associate,122.5,745.2,83998.44
+2026-10,Finance,Frankfurt,Senior Associate,142.9,745.2,97998.18
+2026-11,Finance,Frankfurt,Senior Associate,147.0,745.2,100798.13
+2026-12,Finance,Frankfurt,Senior Associate,108.9,745.2,74665.28
+2027-01,Finance,Frankfurt,Senior Associate,136.1,745.2,93331.6
+2027-02,Finance,Frankfurt,Senior Associate,144.3,745.2,98931.5
+2027-03,Finance,Frankfurt,Senior Associate,149.7,745.2,102664.76
+2027-04,Finance,Frankfurt,Senior Associate,145.7,745.2,99864.82
+2026-05,Finance,Frankfurt,Trainee,126.1,347.76,40328.47
+2026-06,Finance,Frankfurt,Trainee,128.6,347.76,41135.04
+2026-07,Finance,Frankfurt,Trainee,126.1,347.76,40328.47
+2026-08,Finance,Frankfurt,Trainee,103.4,347.76,33069.35
+2026-09,Finance,Frankfurt,Trainee,113.4,347.76,36295.62
+2026-10,Finance,Frankfurt,Trainee,132.4,347.76,42344.89
+2026-11,Finance,Frankfurt,Trainee,136.1,347.76,43554.75
+2026-12,Finance,Frankfurt,Trainee,100.8,347.76,32262.78
+2027-01,Finance,Frankfurt,Trainee,126.1,347.76,40328.47
+2027-02,Finance,Frankfurt,Trainee,133.6,347.76,42748.18
+2027-03,Finance,Frankfurt,Trainee,138.7,347.76,44361.32
+2027-04,Finance,Frankfurt,Trainee,134.9,347.76,43151.46
+2026-05,Finance,London,Associate,423.5,630.0,245477.65
+2026-06,Finance,London,Associate,432.0,630.0,250387.2
+2026-07,Finance,London,Associate,423.5,630.0,245477.65
+2026-08,Finance,London,Associate,347.3,630.0,201291.67
+2026-09,Finance,London,Associate,381.2,630.0,220929.88
+2026-10,Finance,London,Associate,444.7,630.0,257751.53
+2026-11,Finance,London,Associate,457.4,630.0,265115.86
+2026-12,Finance,London,Associate,338.8,630.0,196382.12
+2027-01,Finance,London,Associate,423.5,630.0,245477.65
+2027-02,Finance,London,Associate,448.9,630.0,260206.31
+2027-03,Finance,London,Associate,465.9,630.0,270025.41
+2027-04,Finance,London,Associate,453.2,630.0,262661.08
+2026-05,Finance,London,Counsel,126.1,945.0,109588.24
+2026-06,Finance,London,Counsel,128.6,945.0,111780.0
+2026-07,Finance,London,Counsel,126.1,945.0,109588.24
+2026-08,Finance,London,Counsel,103.4,945.0,89862.35
+2026-09,Finance,London,Counsel,113.4,945.0,98629.41
+2026-10,Finance,London,Counsel,132.4,945.0,115067.65
+2026-11,Finance,London,Counsel,136.1,945.0,118355.29
+2026-12,Finance,London,Counsel,100.8,945.0,87670.59
+2027-01,Finance,London,Counsel,126.1,945.0,109588.24
+2027-02,Finance,London,Counsel,133.6,945.0,116163.53
+2027-03,Finance,London,Counsel,138.7,945.0,120547.06
+2027-04,Finance,London,Counsel,134.9,945.0,117259.41
+2026-05,Finance,London,Partner,242.0,1170.0,260506.89
+2026-06,Finance,London,Partner,246.9,1170.0,265717.03
+2026-07,Finance,London,Partner,242.0,1170.0,260506.89
+2026-08,Finance,London,Partner,198.5,1170.0,213615.65
+2026-09,Finance,London,Partner,217.8,1170.0,234456.2
+2026-10,Finance,London,Partner,254.1,1170.0,273532.24
+2026-11,Finance,London,Partner,261.4,1170.0,281347.44
+2026-12,Finance,London,Partner,193.6,1170.0,208405.51
+2027-01,Finance,London,Partner,242.0,1170.0,260506.89
+2027-02,Finance,London,Partner,256.5,1170.0,276137.3
+2027-03,Finance,London,Partner,266.2,1170.0,286557.58
+2027-04,Finance,London,Partner,259.0,1170.0,278742.37
+2026-05,Finance,London,Senior Associate,272.3,810.0,202894.79
+2026-06,Finance,London,Senior Associate,277.7,810.0,206952.69
+2026-07,Finance,London,Senior Associate,272.3,810.0,202894.79
+2026-08,Finance,London,Senior Associate,223.3,810.0,166373.73
+2026-09,Finance,London,Senior Associate,245.0,810.0,182605.31
+2026-10,Finance,London,Senior Associate,285.9,810.0,213039.53
+2026-11,Finance,London,Senior Associate,294.1,810.0,219126.37
+2026-12,Finance,London,Senior Associate,217.8,810.0,162315.83
+2027-01,Finance,London,Senior Associate,272.3,810.0,202894.79
+2027-02,Finance,London,Senior Associate,288.6,810.0,215068.48
+2027-03,Finance,London,Senior Associate,299.5,810.0,223184.27
+2027-04,Finance,London,Senior Associate,291.3,810.0,217097.43
+2026-05,Finance,London,Trainee,126.1,378.0,43835.29
+2026-06,Finance,London,Trainee,128.6,378.0,44712.0
+2026-07,Finance,London,Trainee,126.1,378.0,43835.29
+2026-08,Finance,London,Trainee,103.4,378.0,35944.94
+2026-09,Finance,London,Trainee,113.4,378.0,39451.76
+2026-10,Finance,London,Trainee,132.4,378.0,46027.06
+2026-11,Finance,London,Trainee,136.1,378.0,47342.12
+2026-12,Finance,London,Trainee,100.8,378.0,35068.24
+2027-01,Finance,London,Trainee,126.1,378.0,43835.29
+2027-02,Finance,London,Trainee,133.6,378.0,46465.41
+2027-03,Finance,London,Trainee,138.7,378.0,48218.82
+2027-04,Finance,London,Trainee,134.9,378.0,46903.76
+2026-05,Finance,New York,Associate,141.2,705.6,91644.99
+2026-06,Finance,New York,Associate,144.0,705.6,93477.89
+2026-07,Finance,New York,Associate,141.2,705.6,91644.99
+2026-08,Finance,New York,Associate,115.8,705.6,75148.89
+2026-09,Finance,New York,Associate,127.1,705.6,82480.49
+2026-10,Finance,New York,Associate,148.2,705.6,96227.24
+2026-11,Finance,New York,Associate,152.5,705.6,98976.59
+2026-12,Finance,New York,Associate,112.9,705.6,73315.99
+2027-01,Finance,New York,Associate,141.2,705.6,91644.99
+2027-02,Finance,New York,Associate,149.6,705.6,97143.69
+2027-03,Finance,New York,Associate,155.3,705.6,100809.49
+2027-04,Finance,New York,Associate,151.1,705.6,98060.14
+2026-05,Finance,New York,Counsel,126.1,1058.4,122738.82
+2026-06,Finance,New York,Counsel,128.6,1058.4,125193.6
+2026-07,Finance,New York,Counsel,126.1,1058.4,122738.82
+2026-08,Finance,New York,Counsel,103.4,1058.4,100645.84
+2026-09,Finance,New York,Counsel,113.4,1058.4,110464.94
+2026-10,Finance,New York,Counsel,132.4,1058.4,128875.76
+2026-11,Finance,New York,Counsel,136.1,1058.4,132557.93
+2026-12,Finance,New York,Counsel,100.8,1058.4,98191.06
+2027-01,Finance,New York,Counsel,126.1,1058.4,122738.82
+2027-02,Finance,New York,Counsel,133.6,1058.4,130103.15
+2027-03,Finance,New York,Counsel,138.7,1058.4,135012.71
+2027-04,Finance,New York,Counsel,134.9,1058.4,131330.54
+2026-05,Finance,New York,Partner,121.0,1310.4,145883.86
+2026-06,Finance,New York,Partner,123.4,1310.4,148801.54
+2026-07,Finance,New York,Partner,121.0,1310.4,145883.86
+2026-08,Finance,New York,Partner,99.2,1310.4,119624.76
+2026-09,Finance,New York,Partner,108.9,1310.4,131295.47
+2026-10,Finance,New York,Partner,127.1,1310.4,153178.05
+2026-11,Finance,New York,Partner,130.7,1310.4,157554.57
+2026-12,Finance,New York,Partner,96.8,1310.4,116707.09
+2027-01,Finance,New York,Partner,121.0,1310.4,145883.86
+2027-02,Finance,New York,Partner,128.3,1310.4,154636.89
+2027-03,Finance,New York,Partner,133.1,1310.4,160472.24
+2027-04,Finance,New York,Partner,129.5,1310.4,156095.73
+2026-05,Finance,New York,Senior Associate,136.1,907.2,113621.08
+2026-06,Finance,New York,Senior Associate,138.9,907.2,115893.5
+2026-07,Finance,New York,Senior Associate,136.1,907.2,113621.08
+2026-08,Finance,New York,Senior Associate,111.6,907.2,93169.29
+2026-09,Finance,New York,Senior Associate,122.5,907.2,102258.97
+2026-10,Finance,New York,Senior Associate,142.9,907.2,119302.14
+2026-11,Finance,New York,Senior Associate,147.0,907.2,122710.77
+2026-12,Finance,New York,Senior Associate,108.9,907.2,90896.87
+2027-01,Finance,New York,Senior Associate,136.1,907.2,113621.08
+2027-02,Finance,New York,Senior Associate,144.3,907.2,120438.35
+2027-03,Finance,New York,Senior Associate,149.7,907.2,124983.19
+2027-04,Finance,New York,Senior Associate,145.7,907.2,121574.56
+2026-05,Finance,New York,Trainee,126.1,423.36,49095.53
+2026-06,Finance,New York,Trainee,128.6,423.36,50077.44
+2026-07,Finance,New York,Trainee,126.1,423.36,49095.53
+2026-08,Finance,New York,Trainee,103.4,423.36,40258.33
+2026-09,Finance,New York,Trainee,113.4,423.36,44185.98
+2026-10,Finance,New York,Trainee,132.4,423.36,51550.31
+2026-11,Finance,New York,Trainee,136.1,423.36,53023.17
+2026-12,Finance,New York,Trainee,100.8,423.36,39276.42
+2027-01,Finance,New York,Trainee,126.1,423.36,49095.53
+2027-02,Finance,New York,Trainee,133.6,423.36,52041.26
+2027-03,Finance,New York,Trainee,138.7,423.36,54005.08
+2027-04,Finance,New York,Trainee,134.9,423.36,52532.22
+2026-05,Regulatory,Frankfurt,Associate,141.2,579.6,75279.81
+2026-06,Regulatory,Frankfurt,Associate,144.0,579.6,76785.41
+2026-07,Regulatory,Frankfurt,Associate,141.2,579.6,75279.81
+2026-08,Regulatory,Frankfurt,Associate,115.8,579.6,61729.45
+2026-09,Regulatory,Frankfurt,Associate,127.1,579.6,67751.83
+2026-10,Regulatory,Frankfurt,Associate,148.2,579.6,79043.8
+2026-11,Regulatory,Frankfurt,Associate,152.5,579.6,81302.2
+2026-12,Regulatory,Frankfurt,Associate,112.9,579.6,60223.85
+2027-01,Regulatory,Frankfurt,Associate,141.2,579.6,75279.81
+2027-02,Regulatory,Frankfurt,Associate,149.6,579.6,79796.6
+2027-03,Regulatory,Frankfurt,Associate,155.3,579.6,82807.79
+2027-04,Regulatory,Frankfurt,Associate,151.1,579.6,80549.4
+2026-05,Regulatory,Frankfurt,Counsel,126.1,869.4,100821.18
+2026-06,Regulatory,Frankfurt,Counsel,128.6,869.4,102837.6
+2026-07,Regulatory,Frankfurt,Counsel,126.1,869.4,100821.18
+2026-08,Regulatory,Frankfurt,Counsel,103.4,869.4,82673.36
+2026-09,Regulatory,Frankfurt,Counsel,113.4,869.4,90739.06
+2026-10,Regulatory,Frankfurt,Counsel,132.4,869.4,105862.24
+2026-11,Regulatory,Frankfurt,Counsel,136.1,869.4,108886.87
+2026-12,Regulatory,Frankfurt,Counsel,100.8,869.4,80656.94
+2027-01,Regulatory,Frankfurt,Counsel,126.1,869.4,100821.18
+2027-02,Regulatory,Frankfurt,Counsel,133.6,869.4,106870.45
+2027-03,Regulatory,Frankfurt,Counsel,138.7,869.4,110903.29
+2027-04,Regulatory,Frankfurt,Counsel,134.9,869.4,107878.66
+2026-05,Regulatory,Frankfurt,Partner,121.0,1076.4,119833.17
+2026-06,Regulatory,Frankfurt,Partner,123.4,1076.4,122229.83
+2026-07,Regulatory,Frankfurt,Partner,121.0,1076.4,119833.17
+2026-08,Regulatory,Frankfurt,Partner,99.2,1076.4,98263.2
+2026-09,Regulatory,Frankfurt,Partner,108.9,1076.4,107849.85
+2026-10,Regulatory,Frankfurt,Partner,127.1,1076.4,125824.83
+2026-11,Regulatory,Frankfurt,Partner,130.7,1076.4,129419.82
+2026-12,Regulatory,Frankfurt,Partner,96.8,1076.4,95866.54
+2027-01,Regulatory,Frankfurt,Partner,121.0,1076.4,119833.17
+2027-02,Regulatory,Frankfurt,Partner,128.3,1076.4,127023.16
+2027-03,Regulatory,Frankfurt,Partner,133.1,1076.4,131816.49
+2027-04,Regulatory,Frankfurt,Partner,129.5,1076.4,128221.49
+2026-05,Regulatory,Frankfurt,Senior Associate,136.1,745.2,93331.6
+2026-06,Regulatory,Frankfurt,Senior Associate,138.9,745.2,95198.24
+2026-07,Regulatory,Frankfurt,Senior Associate,136.1,745.2,93331.6
+2026-08,Regulatory,Frankfurt,Senior Associate,111.6,745.2,76531.91
+2026-09,Regulatory,Frankfurt,Senior Associate,122.5,745.2,83998.44
+2026-10,Regulatory,Frankfurt,Senior Associate,142.9,745.2,97998.18
+2026-11,Regulatory,Frankfurt,Senior Associate,147.0,745.2,100798.13
+2026-12,Regulatory,Frankfurt,Senior Associate,108.9,745.2,74665.28
+2027-01,Regulatory,Frankfurt,Senior Associate,136.1,745.2,93331.6
+2027-02,Regulatory,Frankfurt,Senior Associate,144.3,745.2,98931.5
+2027-03,Regulatory,Frankfurt,Senior Associate,149.7,745.2,102664.76
+2027-04,Regulatory,Frankfurt,Senior Associate,145.7,745.2,99864.82
+2026-05,Regulatory,Frankfurt,Trainee,126.1,347.76,40328.47
+2026-06,Regulatory,Frankfurt,Trainee,128.6,347.76,41135.04
+2026-07,Regulatory,Frankfurt,Trainee,126.1,347.76,40328.47
+2026-08,Regulatory,Frankfurt,Trainee,103.4,347.76,33069.35
+2026-09,Regulatory,Frankfurt,Trainee,113.4,347.76,36295.62
+2026-10,Regulatory,Frankfurt,Trainee,132.4,347.76,42344.89
+2026-11,Regulatory,Frankfurt,Trainee,136.1,347.76,43554.75
+2026-12,Regulatory,Frankfurt,Trainee,100.8,347.76,32262.78
+2027-01,Regulatory,Frankfurt,Trainee,126.1,347.76,40328.47
+2027-02,Regulatory,Frankfurt,Trainee,133.6,347.76,42748.18
+2027-03,Regulatory,Frankfurt,Trainee,138.7,347.76,44361.32
+2027-04,Regulatory,Frankfurt,Trainee,134.9,347.76,43151.46
+2026-05,Regulatory,London,Associate,423.5,630.0,245477.65
+2026-06,Regulatory,London,Associate,432.0,630.0,250387.2
+2026-07,Regulatory,London,Associate,423.5,630.0,245477.65
+2026-08,Regulatory,London,Associate,347.3,630.0,201291.67
+2026-09,Regulatory,London,Associate,381.2,630.0,220929.88
+2026-10,Regulatory,London,Associate,444.7,630.0,257751.53
+2026-11,Regulatory,London,Associate,457.4,630.0,265115.86
+2026-12,Regulatory,London,Associate,338.8,630.0,196382.12
+2027-01,Regulatory,London,Associate,423.5,630.0,245477.65
+2027-02,Regulatory,London,Associate,448.9,630.0,260206.31
+2027-03,Regulatory,London,Associate,465.9,630.0,270025.41
+2027-04,Regulatory,London,Associate,453.2,630.0,262661.08
+2026-05,Regulatory,London,Counsel,126.1,945.0,109588.24
+2026-06,Regulatory,London,Counsel,128.6,945.0,111780.0
+2026-07,Regulatory,London,Counsel,126.1,945.0,109588.24
+2026-08,Regulatory,London,Counsel,103.4,945.0,89862.35
+2026-09,Regulatory,London,Counsel,113.4,945.0,98629.41
+2026-10,Regulatory,London,Counsel,132.4,945.0,115067.65
+2026-11,Regulatory,London,Counsel,136.1,945.0,118355.29
+2026-12,Regulatory,London,Counsel,100.8,945.0,87670.59
+2027-01,Regulatory,London,Counsel,126.1,945.0,109588.24
+2027-02,Regulatory,London,Counsel,133.6,945.0,116163.53
+2027-03,Regulatory,London,Counsel,138.7,945.0,120547.06
+2027-04,Regulatory,London,Counsel,134.9,945.0,117259.41
+2026-05,Regulatory,London,Partner,242.0,1170.0,260506.89
+2026-06,Regulatory,London,Partner,246.9,1170.0,265717.03
+2026-07,Regulatory,London,Partner,242.0,1170.0,260506.89
+2026-08,Regulatory,London,Partner,198.5,1170.0,213615.65
+2026-09,Regulatory,London,Partner,217.8,1170.0,234456.2
+2026-10,Regulatory,London,Partner,254.1,1170.0,273532.24
+2026-11,Regulatory,London,Partner,261.4,1170.0,281347.44
+2026-12,Regulatory,London,Partner,193.6,1170.0,208405.51
+2027-01,Regulatory,London,Partner,242.0,1170.0,260506.89
+2027-02,Regulatory,London,Partner,256.5,1170.0,276137.3
+2027-03,Regulatory,London,Partner,266.2,1170.0,286557.58
+2027-04,Regulatory,London,Partner,259.0,1170.0,278742.37
+2026-05,Regulatory,London,Senior Associate,272.3,810.0,202894.79
+2026-06,Regulatory,London,Senior Associate,277.7,810.0,206952.69
+2026-07,Regulatory,London,Senior Associate,272.3,810.0,202894.79
+2026-08,Regulatory,London,Senior Associate,223.3,810.0,166373.73
+2026-09,Regulatory,London,Senior Associate,245.0,810.0,182605.31
+2026-10,Regulatory,London,Senior Associate,285.9,810.0,213039.53
+2026-11,Regulatory,London,Senior Associate,294.1,810.0,219126.37
+2026-12,Regulatory,London,Senior Associate,217.8,810.0,162315.83
+2027-01,Regulatory,London,Senior Associate,272.3,810.0,202894.79
+2027-02,Regulatory,London,Senior Associate,288.6,810.0,215068.48
+2027-03,Regulatory,London,Senior Associate,299.5,810.0,223184.27
+2027-04,Regulatory,London,Senior Associate,291.3,810.0,217097.43
+2026-05,Regulatory,London,Trainee,126.1,378.0,43835.29
+2026-06,Regulatory,London,Trainee,128.6,378.0,44712.0
+2026-07,Regulatory,London,Trainee,126.1,378.0,43835.29
+2026-08,Regulatory,London,Trainee,103.4,378.0,35944.94
+2026-09,Regulatory,London,Trainee,113.4,378.0,39451.76
+2026-10,Regulatory,London,Trainee,132.4,378.0,46027.06
+2026-11,Regulatory,London,Trainee,136.1,378.0,47342.12
+2026-12,Regulatory,London,Trainee,100.8,378.0,35068.24
+2027-01,Regulatory,London,Trainee,126.1,378.0,43835.29
+2027-02,Regulatory,London,Trainee,133.6,378.0,46465.41
+2027-03,Regulatory,London,Trainee,138.7,378.0,48218.82
+2027-04,Regulatory,London,Trainee,134.9,378.0,46903.76
+2026-05,Regulatory,New York,Associate,141.2,705.6,91644.99
+2026-06,Regulatory,New York,Associate,144.0,705.6,93477.89
+2026-07,Regulatory,New York,Associate,141.2,705.6,91644.99
+2026-08,Regulatory,New York,Associate,115.8,705.6,75148.89
+2026-09,Regulatory,New York,Associate,127.1,705.6,82480.49
+2026-10,Regulatory,New York,Associate,148.2,705.6,96227.24
+2026-11,Regulatory,New York,Associate,152.5,705.6,98976.59
+2026-12,Regulatory,New York,Associate,112.9,705.6,73315.99
+2027-01,Regulatory,New York,Associate,141.2,705.6,91644.99
+2027-02,Regulatory,New York,Associate,149.6,705.6,97143.69
+2027-03,Regulatory,New York,Associate,155.3,705.6,100809.49
+2027-04,Regulatory,New York,Associate,151.1,705.6,98060.14
+2026-05,Regulatory,New York,Counsel,126.1,1058.4,122738.82
+2026-06,Regulatory,New York,Counsel,128.6,1058.4,125193.6
+2026-07,Regulatory,New York,Counsel,126.1,1058.4,122738.82
+2026-08,Regulatory,New York,Counsel,103.4,1058.4,100645.84
+2026-09,Regulatory,New York,Counsel,113.4,1058.4,110464.94
+2026-10,Regulatory,New York,Counsel,132.4,1058.4,128875.76
+2026-11,Regulatory,New York,Counsel,136.1,1058.4,132557.93
+2026-12,Regulatory,New York,Counsel,100.8,1058.4,98191.06
+2027-01,Regulatory,New York,Counsel,126.1,1058.4,122738.82
+2027-02,Regulatory,New York,Counsel,133.6,1058.4,130103.15
+2027-03,Regulatory,New York,Counsel,138.7,1058.4,135012.71
+2027-04,Regulatory,New York,Counsel,134.9,1058.4,131330.54
+2026-05,Regulatory,New York,Partner,121.0,1310.4,145883.86
+2026-06,Regulatory,New York,Partner,123.4,1310.4,148801.54
+2026-07,Regulatory,New York,Partner,121.0,1310.4,145883.86
+2026-08,Regulatory,New York,Partner,99.2,1310.4,119624.76
+2026-09,Regulatory,New York,Partner,108.9,1310.4,131295.47
+2026-10,Regulatory,New York,Partner,127.1,1310.4,153178.05
+2026-11,Regulatory,New York,Partner,130.7,1310.4,157554.57
+2026-12,Regulatory,New York,Partner,96.8,1310.4,116707.09
+2027-01,Regulatory,New York,Partner,121.0,1310.4,145883.86
+2027-02,Regulatory,New York,Partner,128.3,1310.4,154636.89
+2027-03,Regulatory,New York,Partner,133.1,1310.4,160472.24
+2027-04,Regulatory,New York,Partner,129.5,1310.4,156095.73
+2026-05,Regulatory,New York,Senior Associate,136.1,907.2,113621.08
+2026-06,Regulatory,New York,Senior Associate,138.9,907.2,115893.5
+2026-07,Regulatory,New York,Senior Associate,136.1,907.2,113621.08
+2026-08,Regulatory,New York,Senior Associate,111.6,907.2,93169.29
+2026-09,Regulatory,New York,Senior Associate,122.5,907.2,102258.97
+2026-10,Regulatory,New York,Senior Associate,142.9,907.2,119302.14
+2026-11,Regulatory,New York,Senior Associate,147.0,907.2,122710.77
+2026-12,Regulatory,New York,Senior Associate,108.9,907.2,90896.87
+2027-01,Regulatory,New York,Senior Associate,136.1,907.2,113621.08
+2027-02,Regulatory,New York,Senior Associate,144.3,907.2,120438.35
+2027-03,Regulatory,New York,Senior Associate,149.7,907.2,124983.19
+2027-04,Regulatory,New York,Senior Associate,145.7,907.2,121574.56
+2026-05,Regulatory,New York,Trainee,126.1,423.36,49095.53
+2026-06,Regulatory,New York,Trainee,128.6,423.36,50077.44
+2026-07,Regulatory,New York,Trainee,126.1,423.36,49095.53
+2026-08,Regulatory,New York,Trainee,103.4,423.36,40258.33
+2026-09,Regulatory,New York,Trainee,113.4,423.36,44185.98
+2026-10,Regulatory,New York,Trainee,132.4,423.36,51550.31
+2026-11,Regulatory,New York,Trainee,136.1,423.36,53023.17
+2026-12,Regulatory,New York,Trainee,100.8,423.36,39276.42
+2027-01,Regulatory,New York,Trainee,126.1,423.36,49095.53
+2027-02,Regulatory,New York,Trainee,133.6,423.36,52041.26
+2027-03,Regulatory,New York,Trainee,138.7,423.36,54005.08
+2027-04,Regulatory,New York,Trainee,134.9,423.36,52532.22

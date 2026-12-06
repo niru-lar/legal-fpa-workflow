@@ -1,0 +1,71 @@
+matter_id,client,practice,office,partner,fee_type,agreed_discount
+M0001,Client D,Corporate,London,Partner F,Hourly,0.136
+M0002,Client E,Disputes,London,Partner A,Hourly,0.076
+M0003,Client G,Regulatory,Frankfurt,Partner C,Hourly,0.106
+M0004,Client E,Disputes,London,Partner B,Hourly,0.076
+M0005,Client H,Finance,London,Partner E,Hourly,0.115
+M0006,Client C,Finance,London,Partner E,Hourly,0.145
+M0007,Client H,Regulatory,London,Partner F,Hourly,0.115
+M0008,Client G,Corporate,London,Partner E,Hourly,0.106
+M0009,Client F,Finance,New York,Partner E,Hourly,0.093
+M0010,Client C,Corporate,London,Partner A,Hourly,0.145
+M0011,Client B,Corporate,New York,Partner C,Fixed,0.067
+M0012,Client D,Disputes,Frankfurt,Partner D,Hourly,0.136
+M0013,Client E,Finance,London,Partner D,Hourly,0.076
+M0014,Client D,Corporate,London,Partner C,Fixed,0.136
+M0015,Client H,Corporate,Frankfurt,Partner A,Fixed,0.115
+M0016,Client C,Corporate,London,Partner D,Capped,0.145
+M0017,Client D,Regulatory,New York,Partner F,Hourly,0.136
+M0018,Client E,Finance,New York,Partner B,Hourly,0.076
+M0019,Client A,Corporate,New York,Partner F,Hourly,0.115
+M0020,Client F,Corporate,London,Partner C,Hourly,0.093
+M0021,Client F,Corporate,New York,Partner D,Hourly,0.093
+M0022,Client D,Disputes,New York,Partner B,Hourly,0.136
+M0023,Client F,Disputes,London,Partner F,Fixed,0.093
+M0024,Client A,Corporate,London,Partner D,Hourly,0.115
+M0025,Client D,Regulatory,London,Partner A,Capped,0.136
+M0026,Client E,Regulatory,London,Partner C,Capped,0.076
+M0027,Client G,Regulatory,London,Partner C,Hourly,0.106
+M0028,Client H,Finance,New York,Partner E,Hourly,0.115
+M0029,Client G,Disputes,New York,Partner F,Hourly,0.106
+M0030,Client A,Disputes,London,Partner E,Capped,0.115
+M0031,Client B,Corporate,London,Partner F,Hourly,0.067
+M0032,Client C,Disputes,New York,Partner C,Hourly,0.145
+M0033,Client H,Disputes,London,Partner A,Hourly,0.115
+M0034,Client H,Corporate,London,Partner F,Hourly,0.115
+M0035,Client H,Regulatory,Frankfurt,Partner D,Hourly,0.115
+M0036,Client E,Regulatory,London,Partner F,Fixed,0.076
+M0037,Client A,Corporate,London,Partner A,Fixed,0.115
+M0038,Client E,Finance,New York,Partner B,Capped,0.076
+M0039,Client C,Finance,Frankfurt,Partner F,Hourly,0.145
+M0040,Client H,Finance,London,Partner C,Hourly,0.115
+M0041,Client D,Corporate,New York,Partner E,Hourly,0.136
+M0042,Client G,Finance,London,Partner D,Hourly,0.106
+M0043,Client D,Finance,London,Partner A,Hourly,0.136
+M0044,Client H,Corporate,Frankfurt,Partner D,Hourly,0.115
+M0045,Client F,Corporate,London,Partner A,Capped,0.093
+M0046,Client G,Regulatory,London,Partner E,Fixed,0.106
+M0047,Client F,Regulatory,New York,Partner F,Fixed,0.093
+M0048,Client E,Disputes,London,Partner A,Hourly,0.076
+M0049,Client C,Disputes,London,Partner F,Hourly,0.145
+M0050,Client B,Corporate,London,Partner A,Hourly,0.067
+M0051,Client A,Finance,London,Partner C,Fixed,0.115
+M0052,Client C,Regulatory,New York,Partner D,Capped,0.145
+M0053,Client B,Finance,London,Partner E,Hourly,0.067
+M0054,Client E,Corporate,New York,Partner E,Fixed,0.076
+M0055,Client A,Corporate,London,Partner F,Hourly,0.115
+M0056,Client C,Disputes,New York,Partner D,Hourly,0.145
+M0057,Client F,Regulatory,New York,Partner B,Capped,0.093
+M0058,Client B,Regulatory,London,Partner F,Hourly,0.067
+M0059,Client D,Finance,Frankfurt,Partner E,Capped,0.136
+M0060,Client A,Corporate,New York,Partner D,Capped,0.115
+M0061,Client C,Disputes,Frankfurt,Partner B,Fixed,0.145
+M0062,Client G,Corporate,London,Partner A,Capped,0.106
+M0063,Client F,Corporate,London,Partner D,Hourly,0.093
+M0064,Client H,Corporate,London,Partner B,Capped,0.115
+M0065,Client E,Corporate,London,Partner F,Capped,0.076
+M0066,Client B,Finance,London,Partner E,Hourly,0.067
+M0067,Client F,Finance,London,Partner E,Hourly,0.093
+M0068,Client B,Regulatory,London,Partner C,Capped,0.067
+M0069,Client G,Finance,London,Partner A,Capped,0.106
+M0070,Client A,Regulatory,London,Partner A,Hourly,0.115

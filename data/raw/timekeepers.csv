@@ -1,0 +1,77 @@
+timekeeper_id,grade,office,practice,standard_rate,cost_rate
+TK001,Partner,London,Corporate,1300,520
+TK002,Partner,London,Corporate,1300,520
+TK003,Counsel,London,Corporate,1050,430
+TK004,Senior Associate,London,Corporate,900,360
+TK005,Senior Associate,London,Corporate,900,360
+TK006,Associate,London,Corporate,700,290
+TK007,Associate,London,Corporate,700,290
+TK008,Associate,London,Corporate,700,290
+TK009,Trainee,London,Corporate,420,190
+TK010,Partner,London,Disputes,1300,520
+TK011,Partner,London,Disputes,1300,520
+TK012,Counsel,London,Disputes,1050,430
+TK013,Senior Associate,London,Disputes,900,360
+TK014,Senior Associate,London,Disputes,900,360
+TK015,Associate,London,Disputes,700,290
+TK016,Associate,London,Disputes,700,290
+TK017,Associate,London,Disputes,700,290
+TK018,Trainee,London,Disputes,420,190
+TK019,Partner,London,Finance,1300,520
+TK020,Partner,London,Finance,1300,520
+TK021,Counsel,London,Finance,1050,430
+TK022,Senior Associate,London,Finance,900,360
+TK023,Senior Associate,London,Finance,900,360
+TK024,Associate,London,Finance,700,290
+TK025,Associate,London,Finance,700,290
+TK026,Associate,London,Finance,700,290
+TK027,Trainee,London,Finance,420,190
+TK028,Partner,London,Regulatory,1300,520
+TK029,Partner,London,Regulatory,1300,520
+TK030,Counsel,London,Regulatory,1050,430
+TK031,Senior Associate,London,Regulatory,900,360
+TK032,Senior Associate,London,Regulatory,900,360
+TK033,Associate,London,Regulatory,700,290
+TK034,Associate,London,Regulatory,700,290
+TK035,Associate,London,Regulatory,700,290
+TK036,Trainee,London,Regulatory,420,190
+TK037,Partner,Frankfurt,Corporate,1196,478
+TK038,Counsel,Frankfurt,Corporate,966,396
+TK039,Senior Associate,Frankfurt,Corporate,828,331
+TK040,Associate,Frankfurt,Corporate,644,267
+TK041,Trainee,Frankfurt,Corporate,386,175
+TK042,Partner,Frankfurt,Disputes,1196,478
+TK043,Counsel,Frankfurt,Disputes,966,396
+TK044,Senior Associate,Frankfurt,Disputes,828,331
+TK045,Associate,Frankfurt,Disputes,644,267
+TK046,Trainee,Frankfurt,Disputes,386,175
+TK047,Partner,Frankfurt,Finance,1196,478
+TK048,Counsel,Frankfurt,Finance,966,396
+TK049,Senior Associate,Frankfurt,Finance,828,331
+TK050,Associate,Frankfurt,Finance,644,267
+TK051,Trainee,Frankfurt,Finance,386,175
+TK052,Partner,Frankfurt,Regulatory,1196,478
+TK053,Counsel,Frankfurt,Regulatory,966,396
+TK054,Senior Associate,Frankfurt,Regulatory,828,331
+TK055,Associate,Frankfurt,Regulatory,644,267
+TK056,Trainee,Frankfurt,Regulatory,386,175
+TK057,Partner,New York,Corporate,1456,582
+TK058,Counsel,New York,Corporate,1176,482
+TK059,Senior Associate,New York,Corporate,1008,403
+TK060,Associate,New York,Corporate,784,325
+TK061,Trainee,New York,Corporate,470,213
+TK062,Partner,New York,Disputes,1456,582
+TK063,Counsel,New York,Disputes,1176,482
+TK064,Senior Associate,New York,Disputes,1008,403
+TK065,Associate,New York,Disputes,784,325
+TK066,Trainee,New York,Disputes,470,213
+TK067,Partner,New York,Finance,1456,582
+TK068,Counsel,New York,Finance,1176,482
+TK069,Senior Associate,New York,Finance,1008,403
+TK070,Associate,New York,Finance,784,325
+TK071,Trainee,New York,Finance,470,213
+TK072,Partner,New York,Regulatory,1456,582
+TK073,Counsel,New York,Regulatory,1176,482
+TK074,Senior Associate,New York,Regulatory,1008,403
+TK075,Associate,New York,Regulatory,784,325
+TK076,Trainee,New York,Regulatory,470,213
