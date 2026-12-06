@@ -1,0 +1,5 @@
+scenario,assumption,net_fees_impact,margin_impact,cash_impact_by_year_end
+Rate increase,Agreed rates +3% from January,907125,907125,131401
+Better realisation,Realisation +2 points on all forecast work,801407,801407,210687
+Faster billing,90% of work billed the next month (today 65%),0,0,1680764
+Lower hours,Hours 5% below current run-rate,-1797808,-1797808,-472638
